@@ -1,0 +1,37 @@
+📌 Ringkasan Roadmap 24 Hari (Versi Padat)
+🔹 Minggu 1 → Python & Data (6 hari)
+
+Python dasar (variabel, loop, fungsi, OOP).
+Numpy & Pandas (olah data).
+Matplotlib (visualisasi).
+
+🔹 Minggu 2 → Machine Learning (6 hari)
+
+Statistik dasar.
+Regresi (linear & logistik).
+Decision Tree / Random Forest.
+Evaluasi model (akurasi, confusion matrix).
+Mini project → prediksi harga rumah.
+
+🔹 Minggu 3 → Deep Learning (6 hari)
+
+Neural Network dasar.
+TensorFlow/Keras.
+CNN (gambar).
+RNN sederhana (teks).
+Mini project → klasifikasi gambar MNIST.
+
+🔹 Minggu 4 → Engineering & Final Project (6 hari)
+
+Git & GitHub dasar.
+Deploy model sederhana (Flask API / Colab).
+Final Project → pilih salah satu:
+Chatbot sederhana, atau
+Image classifier, atau
+Rekomendasi film.
+
+⚡ Jadi, intinya:
+1 minggu → Python & Data
+1 minggu → Machine Learning
+1 minggu → Deep Learning
+1 minggu → Engineering + Project
